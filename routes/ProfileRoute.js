@@ -1,6 +1,6 @@
 var express = require('express');
 
-const {get, getById, }  = require('../Controllers/ProfileController');
+const {get, getById, create, update, destroy}  = require('../Controllers/ProfileController');
 const { authenticateAdmin } = require('../middlewares/jwt')
 
 
